@@ -131,4 +131,4 @@ MIT License - see LICENSE file for details.
 - [T3 Stack](https://create.t3.gg) - Modern web development stack
 
 ### Inspiration
-- [T3 Chat](https://t3.chat) - Modern chat interface inspiration
+- [T3 Chat](https://t3.chat) - Modern chat interface inspiration# t3-chat-clone
